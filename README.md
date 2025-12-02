@@ -1,1 +1,31 @@
-# Eco-Pulse-App
+# EcoPulse
+
+## Description
+
+EcoPulse is a mobile application that allows users to track their carbon footprint and reduce their environmental impact.
+
+## Features
+
+- [ ] Track carbon footprint
+- [ ] Reduce carbon footprint
+- [ ] Reward points
+- [ ] Leaderboard
+- [ ] Settings
+
+## Technologies
+
+- [Flutter](https://flutter.dev)
+- [Dart](https://dart.dev)
+- [Firebase](https://firebase.google.com)
+
+## Helpful Links
+
+- [Flutter Documentation](https://docs.flutter.dev)
+- [Dart Documentation](https://dart.dev/guides)
+- [Firebase Documentation](https://firebase.google.com/docs)
+- [How to do pull requests](https://graphite.dev/guides/create-pr-from-gh-command-line)
+- [Carbon Calculator](https://www.carbonfootprint.com/measure.html)
+
+## Link
+
+https://github.com/MasonD-007/eco_pulse
